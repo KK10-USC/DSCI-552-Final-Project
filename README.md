@@ -13,8 +13,10 @@ Data:
 
 
 Notes:
-Took forever to run, tried to get clean output, was not able to make it look nice before submitting, please run again if necessary. 
-Please make sure the libraries for this code are installed, before running
+- Took forever to run, accidentally cleared all outputs, was not able to run all code before submitting, please run again if necessary. 
+- Please make sure the libraries for this code are installed, before running
+- In jupyter notebook, used the Python(Tensorflow) kernel
+
 
 - libraries:
 import os
